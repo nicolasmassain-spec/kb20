@@ -1,0 +1,25 @@
+KETTLEBELL 20 — installer l'appli hors connexion sur ton téléphone
+
+1. Mettre l'appli en ligne (une seule fois, depuis un ordinateur)
+   - Crée un compte gratuit sur github.com.
+   - Bouton « + » en haut à droite > « New repository ».
+     Nom : kb20 — coche « Public » — « Create repository ».
+   - Clique sur « uploading an existing file », puis glisse TOUS les fichiers
+     de ce dossier (index.html, sw.js, manifest.webmanifest et les 3 images .png).
+     Valide avec « Commit changes ».
+   - Onglet « Settings » > « Pages » (menu de gauche).
+     Source : « Deploy from a branch » ; Branch : « main », dossier « / (root) » > « Save ».
+   - Attends 1 à 2 minutes : ton adresse s'affiche en haut de la page Pages,
+     du type https://TON-PSEUDO.github.io/kb20/
+
+2. Installer sur le téléphone (avec du réseau, une seule fois)
+   - iPhone : ouvre l'adresse dans Safari > bouton Partager > « Sur l'écran d'accueil ».
+   - Android : ouvre l'adresse dans Chrome > menu ⋮ > « Installer l'application »
+     (ou « Ajouter à l'écran d'accueil »).
+   - Ouvre l'appli une fois depuis l'icône : elle se met en mémoire.
+
+3. Ensuite
+   - L'appli marche sans réseau : minuteurs, dessins, suivi.
+   - Les séances sont enregistrées sur le téléphone uniquement.
+     Fais de temps en temps « Exporter » dans l'onglet Réglages pour garder une sauvegarde.
+   - Pour une mise à jour : remplace index.html sur GitHub, puis ouvre l'appli une fois avec du réseau.
